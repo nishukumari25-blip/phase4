@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: rgb(118, 214, 118);
+    font-family: Arial, sans-serif;
+}
+h1 {
+    text-align: center;
+    margin-top: 40px;
+}
+p {
+    text-align: center;
+    margin-top: 20px;
+}
+.container {
+    background-color: rgb(71, 175, 71);
+    width: 420px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+input {
+    width: 70%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+button {
+    padding: 10px 15px;
+    margin-left: 5px;
+    border: none;
+    background-color: rgb(71, 154, 71);
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bolder;
+}
+button:hover {
+    background-color: rgb(29, 166, 29);
+}
+#output {
+    margin-top: 20px;
+    text-align: left;
+    line-height: 1.6;
+    overflow-x: auto;
+}

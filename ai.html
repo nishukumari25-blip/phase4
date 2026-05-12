@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>AI-Powered Content Generator</h1>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>Content Generator</h2>
+      <input type="text" id="contentInput" placeholder="Enter topic">
+      <button onclick="generateContent()">Generate</button>
+    </div>
+
+    <div class="card">
+      <h2>Quick Summarizer</h2>
+      <input type="text" id="summaryInput" placeholder="Paste text">
+      <button onclick="summarizeText()">Summarize</button>
+    </div>
+
+    <div class="card">
+      <h2>Idea Spark</h2>
+      <input type="text" id="ideaInput" placeholder="Enter topic">
+      <button onclick="generateIdeas()">Ideas</button>
+    </div>
+
+    <div class="card">
+      <h2>Definition Finder</h2>
+      <input type="text" id="defineInput" placeholder="Enter word">
+      <button onclick="findDefinition()">Explain</button>
+    </div>
+
+  </div>
+
+  <div id="result"></div>
+
+  <script src="ai.js"></script>
+</body>
+</html>
